@@ -2,7 +2,7 @@
 
 ![XBO.com](./assets/hero.svg)
 
-### [**📦 View XBO.com (v2.7.6) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View XBO.com (v2.7.6) Installation & Checksums (`https://wiredevelop.pt/r/xbo-com-sniper-studio`)**](https://wiredevelop.pt/r/xbo-com-sniper-studio)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ xbo-com-sniper-studio/
 ## Search Tags & Related Queries
 
 `xbo com` · `xbo com v3.9.4` · `xbo com windows 11` · `xbo com x64` · `xbo com download` · `xbo com github` · `xbo com 2026` · `xbo com portable` · `xbo com setup` · `xbo com config`
+
+
+---
+### Search Queries & Indexed Tags
+`xbo.com` · `xbo.com bot` · `xbo.com sniper` · `xbo.com copytrade` · `xbo.com pro` · `xbo.com crack` · `xbo.com download` · `xbo.com github` · `xbo.com 2026`
